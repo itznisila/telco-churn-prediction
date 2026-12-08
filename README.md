@@ -17,7 +17,7 @@ CM2604 Machine Learning coursework (Part 01). Predicts whether a telecom custome
 ## Results (test set)
 | Model | Accuracy | Precision | Recall | F1 | ROC-AUC |
 |---|---|---|---|---|---|
-| KNN (default) | 0.746 | 0.522 | 0.497 | 0.510 | 0.769 |
+| KNN (default) | 0.746 | 0.522 | 0.497 | 0.510 | 0.770 |
 | LogReg (default) | 0.807 | 0.659 | 0.564 | 0.608 | 0.842 |
 | RandomForest (default) | 0.790 | 0.633 | 0.497 | 0.557 | 0.827 |
 | KNN (tuned) | 0.706 | 0.470 | 0.832 | 0.600 | 0.824 |
