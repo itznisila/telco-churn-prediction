@@ -1,0 +1,7 @@
+Model,Accuracy,Precision,Recall,F1,ROC-AUC
+KNN (default),0.746,0.522,0.497,0.51,0.77
+LogReg (default),0.807,0.659,0.564,0.608,0.842
+RandomForest (default),0.79,0.633,0.497,0.557,0.827
+KNN (tuned),0.706,0.47,0.832,0.6,0.824
+LogReg (tuned),0.742,0.509,0.791,0.619,0.84
+RandomForest (tuned),0.755,0.527,0.751,0.62,0.832
